@@ -165,12 +165,12 @@ export default function DashboardPage() {
           <div className="flex-1 pb-12">
             <div id="dashboard-content">
               {/* Header */}
-              <div className="bg-gradient-to-r from-primary via-secondary to-accent text-white p-8 md:p-12 mb-8">
+              <div className="bg-gradient-to-r from-primary via-secondary to-accent text-white p-8 md:p-12 mb-8 md:px-[78px] mr-[-300px] border-[px] rounded-sm">
                 <div className="max-w-6xl mx-auto">
-                  <h1 className="text-3xl md:text-5xl font-bold mb-2">
+                  <h1 className="text-3xl md:text-5xl font-bold mb-2 text-secondary-foreground text-center">
                     {t.welcomeBack} {user.name}
                   </h1>
-                  <p className="text-white/80 text-lg">
+                  <p className="text-lg text-primary-foreground text-center">
                     {language === "fa" ? "آخرین به‌روزرسانی: امروز" : "Last updated: Today"}
                   </p>
                 </div>

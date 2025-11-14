@@ -3,13 +3,14 @@
 import type React from "react"
 
 import { useState } from "react"
-import { useRouter } from "next/navigation"
+import { useRouter } from 'next/navigation'
 import { useApp } from "@/lib/contexts/app-context"
 import { translations } from "@/lib/translations"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { AnimatedPage } from "@/components/animated-page"
 import { Navbar } from "@/components/navbar"
+import { FallingCoins } from "@/components/falling-coins"
 import { motion } from "framer-motion"
 
 export default function LoginPage() {
@@ -36,6 +37,9 @@ export default function LoginPage() {
         <div className="min-h-screen flex items-center justify-center relative overflow-hidden p-4">
           {/* Background gradient */}
           <div className="absolute inset-0 bg-gradient-to-br from-primary via-secondary to-accent opacity-90" />
+
+          {/* Falling coins animation */}
+          <FallingCoins />
 
           {/* Animated background elements */}
           <div className="absolute inset-0 overflow-hidden">

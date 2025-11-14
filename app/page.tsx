@@ -1,29 +1,16 @@
 "use client"
 
 import { useEffect } from "react"
-import { useRouter } from "next/navigation"
+import { useRouter } from 'next/navigation'
 import { useApp } from "@/lib/contexts/app-context"
 import { translations } from "@/lib/translations"
 import { Button } from "@/components/ui/button"
 import { AnimatedPage } from "@/components/animated-page"
 import { Navbar } from "@/components/navbar"
 import { ExpensePlanner } from "@/components/expense-planner"
+import { FallingCoins } from "@/components/falling-coins"
 import { motion } from "framer-motion"
-import {
-  TrendingUp,
-  PieChart,
-  Target,
-  MessageSquare,
-  FileText,
-  Sparkles,
-  GraduationCap,
-  Briefcase,
-  Users,
-  Rocket,
-  Heart,
-  Wallet,
-  ChevronDown,
-} from "lucide-react"
+import { TrendingUp, PieChart, Target, MessageSquare, FileText, Sparkles, GraduationCap, Briefcase, Users, Rocket, Heart, Wallet, ChevronDown } from 'lucide-react'
 
 export default function HomePage() {
   const { language, user } = useApp()
@@ -51,6 +38,8 @@ export default function HomePage() {
           <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
             {/* Animated gradient background */}
             <div className="absolute inset-0 bg-gradient-to-br from-primary via-secondary to-accent" />
+
+            <FallingCoins />
 
             {/* Animated orbs */}
             <div className="absolute inset-0 overflow-hidden">

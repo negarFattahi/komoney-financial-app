@@ -129,7 +129,7 @@ export function DashboardSidebar({ activeSection, onSectionChange }: DashboardSi
   ]
 
   return (
-    <div className="w-64 bg-sidebar border-r border-sidebar-border h-[calc(100vh-4rem)] sticky top-16 overflow-y-auto">
+    <div className="w-64 border-r border-sidebar-border h-[calc(100vh-4rem)] sticky top-16 overflow-y-auto text-background bg-background mx-[px] my-[180px]">
       <div className="p-4 space-y-2">
         {sections.map((section) => (
           <button
