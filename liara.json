@@ -1,0 +1,8 @@
+{
+  "app": "trusting-benz-jafvgkkvq",
+  "port": 3000,
+  "build": {
+    "location": "iran"
+  },
+  "disks": []
+}
